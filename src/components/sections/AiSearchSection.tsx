@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { AI_EXAMPLE_CHIPS } from '../../data/clinicData';
 import type { AiConsultResult, ClinicSlug, PageRoute } from '../../types/navigation';
+import { demoConsult } from '../../lib/demoConsult';
 
 interface AiSearchSectionProps {
   externalQuery: { text: string; nonce: number } | null;
@@ -36,6 +37,10 @@ export default function AiSearchSection({
     setError(null);
 
     try {
+      if (import.meta.env.VITE_STATIC_DEMO === 'true') {
+        setResult(await demoConsult(cleaned));
+        return;
+      }
       const res = await fetch('/api/ai-consult', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
