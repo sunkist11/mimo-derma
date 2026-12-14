@@ -18,12 +18,12 @@ export const CLINIC_INFO = {
 };
 
 export const IMAGES = {
-  heroDiagnostic: '/src/assets/images/hero_skin_diagnostic_1797226716690.jpg',
-  heroCollagen: '/src/assets/images/hero_collagen_macro_1797226719138.jpg',
-  heroInterior: '/src/assets/images/hero_clinic_interior_1797226719423.jpg',
-  clinicLifting: '/src/assets/images/clinic_lifting_vertical_1797226721215.jpg',
-  clinicPigment: '/src/assets/images/clinic_pigment_vertical_1797226722602.jpg',
-  clinicRegen: '/src/assets/images/clinic_regenerative_vertical_1797226722041.jpg',
+  heroDiagnostic: `${import.meta.env.BASE_URL}src/assets/images/hero_skin_diagnostic_1797226716690.jpg`,
+  heroCollagen: `${import.meta.env.BASE_URL}src/assets/images/hero_collagen_macro_1797226719138.jpg`,
+  heroInterior: `${import.meta.env.BASE_URL}src/assets/images/hero_clinic_interior_1797226719423.jpg`,
+  clinicLifting: `${import.meta.env.BASE_URL}src/assets/images/clinic_lifting_vertical_1797226721215.jpg`,
+  clinicPigment: `${import.meta.env.BASE_URL}src/assets/images/clinic_pigment_vertical_1797226722602.jpg`,
+  clinicRegen: `${import.meta.env.BASE_URL}src/assets/images/clinic_regenerative_vertical_1797226722041.jpg`,
 };
 
 export interface HeroSlide {
