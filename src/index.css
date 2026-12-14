@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+:root {
+  --gold: #FCA400;
+  --bg: #101010;
+  --bg2: #F6F6F6;
+  --black: #000000;
+  --white: #FFFFFF;
+  --text-dim: rgba(255, 255, 255, 0.6);
+  --line: #DDDDDD;
+  --soft-lavender: #E4E5F1;
+  --ease-luxury: cubic-bezier(0.63, 0.04, 0.53, 1);
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --font-display: "Manrope", "Pretendard Variable", sans-serif;
+  --font-sub-en: "Sulphur Point", "Manrope", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--white);
+    overflow-x: clip;
+  }
+
+  a,
+  button {
+    transition-duration: 400ms;
+    transition-timing-function: var(--ease-luxury);
+  }
+}
+
+.font-display-en {
+  font-family: var(--font-display);
+  font-weight: 800;
+}
+
+.font-sub-en {
+  font-family: var(--font-sub-en);
+}
+
+.section-container {
+  width: 100%;
+  max-width: 1640px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+@media (min-width: 768px) {
+  .section-container {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .section-container {
+    padding-left: 80px;
+    padding-right: 80px;
+  }
+}
+
+.section-title {
+  font-size: clamp(36px, 4.4vw, 85px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.section-py {
+  padding-top: 104px;
+  padding-bottom: 104px;
+}
+
+@media (min-width: 1024px) {
+  .section-py {
+    padding-top: 168px;
+    padding-bottom: 168px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .section-py {
+    padding-top: 210px;
+    padding-bottom: 210px;
+  }
+}
+
+.luxury-transition {
+  transition: all 0.4s cubic-bezier(0.63, 0.04, 0.53, 1);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom scrollbar for dark luxury feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101010;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FCA400;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
