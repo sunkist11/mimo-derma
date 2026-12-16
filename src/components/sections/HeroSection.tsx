@@ -80,6 +80,9 @@ export default function HeroSection({ onScrollToAi }: HeroSectionProps) {
             <p className="text-[16px] lg:text-[20px] font-medium text-white/90 leading-[1.6] max-w-[460px]">
               {currentSlide.description}
             </p>
+            <p className="mt-3 inline-block rounded-sm bg-black/65 px-2.5 py-1 text-xs leading-relaxed text-white/90">
+              홈페이지 제작 예시 · 실제 진료·예약 불가
+            </p>
           </div>
 
           {/* Bottom-Left Monumental 2-Line Overlapping Animated Copy + Pagination */}
