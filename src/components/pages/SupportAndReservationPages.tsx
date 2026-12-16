@@ -283,8 +283,7 @@ export function ReservationPage({
           </p>
           <h1 className="section-title text-white mb-5">온라인 진료 예약</h1>
           <p className="text-[17px] text-white/70 max-w-2xl">
-            원하시는 지점과 진료분야, 일정을 선택해 주시면 전담 컨시어지가 예약
-            확정 안내를 드립니다.
+            예약 화면 예시입니다. 실제 예약은 접수되지 않으니, 실명이나 전화번호는 입력하지 마세요.
           </p>
         </div>
       </section>
